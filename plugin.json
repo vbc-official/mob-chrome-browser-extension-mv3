@@ -1,0 +1,17 @@
+{
+  "name": "mob-chrome-browser-extension-mv3",
+  "displayName": "Building Secure Chrome and Edge Extensions on Manifest V3 (Xây dựng Tiện ích Chrome và Edge Bảo mật trên Manifest V3)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/mob-chrome-browser-extension-mv3",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Building Secure Chrome and Edge Extensions on Manifest V3 | Xây dựng Tiện ích Chrome và Edge Bảo mật trên Manifest V3 - Phát triển tiện ích trình duyệt Chrome và Edge tuân thủ Manifest",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply mob-chrome-browser-extension-mv3 (Xây dựng Tiện ích Chrome và Edge Bảo mật trên Manifest V3) to my current task",
+    "Validate inputs and checklist for mob-chrome-browser-extension-mv3"
+  ]
+}
